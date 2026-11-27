@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Detail | Cut Kholifah Azhra Annas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="detail-page">
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">CUT<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="index.html#experience">EXPERIENCE</a></li>
+      <li><a href="index.html#projects">PROJECT</a></li>
+      <li><a href="index.html#skills">SKILLS</a></li>
+      <li><a href="index.html#certifications">CERTIFICATIONS</a></li>
+      <li><a href="index.html#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+  <main>
+    <section class="detail-hero">
+      <div class="container">
+        <div class="eyebrow">Project Detail</div>
+        <h1 class="detail-title" id="project-title">Nama Project</h1>
+        <p class="detail-meta" id="project-meta">Kategori Project</p>
+      </div>
+    </section>
+    <section>
+      <div class="container detail-content">
+        <p class="detail-description" id="project-description">Tuliskan gambaran lengkap project, tujuan, proses pengerjaan, dan hasil akhir di bagian ini.</p>
+        <a id="project-link"class="btn"href="#"target="_blank"rel="noopener noreferrer"style="display:none;"><i class="fas fa-external-link-alt"></i>View Full Project</a>
+        <h2 class="section-head"></h2>
+        <div class="detail-gallery" id="project-gallery">
+          <div class="detail-placeholder">Tambahkan gambar project di folder images, lalu atur daftar gambar pada script di bawah.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Cut Kholifah Azhra Annas · Portfolio</footer>
+
+  <script>
+    // Tambahkan detail dan nama file gambar untuk setiap project di object ini.
+    const projects = {
+      "daycare": {
+        title: "Iklan “Daycare”",
+        meta: "Periklanan · Ketua Project",
+        description: "Memimpin Tim beranggotakan 8 orang untuk merancang dan mengeksekusi proyek Iklan bertema “ Daycare” dari Rumah Daycare. Bertanggung jawab dalam membagi tugas , pengamatan proses desain, hingga eksekusi iklan.  Berkoordinasi langsung dengan klien dan dosen untuk memastikan iklan sesuai dengan brief dan target audiens. Proyek ini mencangkup pembuatan Proposal, Iklan , Startegi Kreatif , dan Strategi Media.",
+        images: ["daycare-1.png"],
+        projectLink: "https://drive.google.com/file/d/1PkFbbMgXK3SYpcPOqgCUA5FU3Bx4YogJ/view"
+      },
+      "murame": {
+        title: "Iklan “Murame Chicken Steak”",
+        meta: "Periklanan · Ketua Project",
+        description: "Memimpin Tim beranggotakan 6 orang untuk merancang dan mengeksekusi proyek Iklan Produk makanan dari Murame Chicken Steak. Bertanggung jawab dalam pembagian tugas , pengamatan proses desain, hingga eksekusi iklan. Berkoordinasi langsung dengan dosen untuk memastikan iklan sesuai dengan brief dan target audiens. Proyek ini mencangkup pembuatan Proposal, Iklan , Startegi Kreatif , dan Strategi Media.",
+        images: ["murame-1.png"],
+        projectLink: "https://drive.google.com/file/d/1HANxhiXW6FIc8RhDW_fKUHkFZay9G-GA/view?usp=drivesdk"
+      },
+      "nibaru": {
+        title: "Instagram Feed — Nibaru",
+        meta: "Social Media Design",
+        description: "Membuat Social Media Content pada Produk Nibaru sebagai project akhir dari mata kuliah DKV3.",
+        images: ["nibaru-1.png", "nibaru-2.png", "nibaru-3.png", "nibaru-4.png", "nibaru-5.png", "nibaru-6.png", "nibaru-7.png", "nibaru-8.png", "nibaru-9.png"]
+      },
+      "instagram-story": {
+        title: "Social Media Content — Instagram Story",
+        meta: "Social Media Design",
+        description: "Membuat Social Media Content pada Instagram Story sebagai project akhir dari mata kuliah DKV3.",
+        images: ["instagram-story-1.png", "instagram-story-2.png", "instagram-story-3.png", "instagram-story-4.png", "instagram-story-5.png"]
+      },
+      "ultra-milk": {
+        title: "Infografis Brand Ultra Milk",
+        meta: "Infografis · Industri Budaya",
+        description: "Membuat Desain Infografis pada produk komersil untuk project akhir Industri Budaya.",
+        images: ["ultra-milk-1.png", "ultra-milk-2.png", "ultra-milk-3.png", "ultra-milk-4.png", "ultra-milk-5.png", "ultra-milk-6.png"]
+      },
+      "popup-book": {
+        title: "Desain Buku Pop Up",
+        meta: "Editorial · DKV 3",
+        description: "Membuat Desain Buku Pop Up sebagai project akhir dari mata kuliah Desain Komunikasi Visual 3.",
+        images: ["popup-book-1.png", "popup-book-2.png", "popup-book-3.png", "popup-book-4.png", "popup-book-5.png", "popup-book-6.png", "popup-book-7.png"]
+      },
+      "dapoer-mamuy": {
+        title: "Desain Produk Packaging",
+        meta: "Packaging Design · DKV 3",
+        description: "Membuat Desain Produk Packaging serta Mock Up dari UMKM Dapoer Mamuy. Project ini berkolaborasi dengan UMKM yang memiliki Nomor Induk Berusaha (NIB), Project ini sebagai tugas akhir untuk mata kuliah DKV3.",
+        images: ["dapoer-mamuy-1.png", "dapoer-mamuy-2.png", "dapoer-mamuy-3.png", "dapoer-mamuy-4.png", "dapoer-mamuy-5.png", "dapoer-mamuy-6.png", "dapoer-mamuy-7.png", "dapoer-mamuy-8.png", "dapoer-mamuy-9.png"]
+      },
+      "finansial-cerdas": {
+        title: "Finansial Cerdas Generasi Z",
+        meta: "Tugas Akhir · Universitas Indraprasta PGRI",
+        description: "Final project ini merupakan Tugas akhir dari syarat kelulusan pada Universitas Indraprasta PGRI. hasil akhir yang dibuat berupa media infografik serta media pendukung lainnya, berikut merupakan Judul Tugas akhir  saya : ",
+        images: ["finansial-cerdas-1.png", "finansial-cerdas-2.png", "finansial-cerdas-3.png", "finansial-cerdas-4.png", "finansial-cerdas-5.png", "finansial-cerdas-6.png", "finansial-cerdas-7.png", "finansial-cerdas-8.png"]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const projectKey = params.get("project") || "daycare";
+    const project = projects[projectKey] || projects["daycare"];
+
+    document.title = project.title + " | Cut Kholifah Azhra Annas";
+    document.getElementById("project-title").textContent = project.title;
+    document.getElementById("project-meta").textContent = project.meta;
+    document.getElementById("project-description").textContent = project.description;
+    const projectLink = document.getElementById("project-link");
+    if (project.projectLink) {
+        projectLink.href = project.projectLink;
+        projectLink.style.display = "inline-flex";
+    }
+    const gallery = document.getElementById("project-gallery");
+    gallery.innerHTML = "";
+    project.images.forEach((fileName) => {
+      const img = document.createElement("img");
+      img.src = "images/" + fileName;
+      img.alt = "Preview " + project.title;
+      img.onerror = () => {
+        const placeholder = document.createElement("div");
+        placeholder.className = "detail-placeholder";
+        placeholder.textContent = "Ganti dengan gambar: images/" + fileName;
+        img.replaceWith(placeholder);
+      };
+      gallery.appendChild(img);
+    });
+  </script>
+</body>
+</html>
